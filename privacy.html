@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Anti-Gravity Inbox</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { font-size: 1.15rem; margin-top: 1.5rem; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 1.25rem; }
+    nav {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p><em>Last updated: December 30, 2026</em></p>
+
+    <h2>1. Overview</h2>
+    <p>
+      Anti-Gravity Inbox is a private, self-hosted workflow automation utility operated by the account owner
+      to sync prompt files and execution logs between Google Drive and a private Linux workstation.
+    </p>
+
+    <h2>2. Data Accessed</h2>
+    <p>When authorized via Google OAuth, the application accesses Google Drive strictly to:</p>
+    <ul>
+      <li>Read and move user-submitted prompt files (<code>.txt</code> and <code>.md</code>) placed in the <code>Antigravity-Inbox</code> folder.</li>
+      <li>Write archived prompt files to <code>Antigravity-Inbox/Processed</code> and execution logs to <code>Antigravity-Inbox/Logs</code>.</li>
+    </ul>
+
+    <h2>3. How Data Is Used</h2>
+    <p>
+      Google user data is used solely to perform the user-configured inbox automation workflow. Data is
+      never sold, rented, shared with third parties, or used for advertising, profiling, or training
+      generalized AI/ML models.
+    </p>
+
+    <h2>4. Data Storage &amp; Security</h2>
+    <p>
+      OAuth tokens and synced files are stored exclusively on the user's private self-hosted machine
+      with restricted local file permissions. Users may revoke access at any time via their
+      <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">Google Account permissions</a>
+      page or by deleting local credentials.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      For questions or data deletion requests regarding this application, contact:
+      <a href="mailto:mmonahan182@gmail.com">mmonahan182@gmail.com</a>.
+    </p>
+
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </main>
+</body>
+</html>
